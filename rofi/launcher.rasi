@@ -1,0 +1,78 @@
+/* Tema Minimalista Lila para Rofi */
+
+* {
+    bg-col:  #1e1e2e; /* Fondo oscuro */
+    bg-sel:  #cba6f7; /* Acento Lila para la selección */
+    fg-col:  #cdd6f4; /* Texto claro */
+    fg-sel:  #1e1e2e; /* Texto oscuro al seleccionar */
+    border-col: #cba6f7; /* Borde Lila */
+    
+    width: 600px;
+    font: "JetBrainsMono Nerd Font 12";
+}
+
+window {
+    height: 450px;
+    border: 2px solid;
+    border-color: @border-col;
+    background-color: @bg-col;
+    border-radius: 12px;
+}
+
+mainbox {
+    background-color: @bg-col;
+    padding: 20px;
+}
+
+inputbar {
+    children: [prompt, entry];
+    background-color: @bg-col;
+    border-radius: 8px;
+    padding: 12px;
+}
+
+prompt {
+    background-color: @bg-col;
+    text-color: @bg-sel;
+    padding: 0 10px 0 0;
+    font: "JetBrainsMono Nerd Font Bold 12";
+}
+
+entry {
+    background-color: @bg-col;
+    text-color: @fg-col;
+    placeholder: "Buscar aplicación...";
+    placeholder-color: #6c7086;
+}
+
+listview {
+    border: 0px;
+    background-color: @bg-col;
+    columns: 1;
+    lines: 7;
+    margin: 20px 0 0 0;
+}
+
+element {
+    padding: 10px 15px;
+    background-color: @bg-col;
+    text-color: @fg-col;
+    border-radius: 8px;
+}
+
+element-icon {
+    size: 24px;
+    margin: 0 15px 0 0;
+    background-color: transparent;
+}
+
+element selected {
+    background-color: @bg-sel;
+    text-color: @fg-sel;
+}
+
+element-text {
+    background-color: transparent;
+    text-color: inherit;
+    vertical-align: 0.5;
+}
